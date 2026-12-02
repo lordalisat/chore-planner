@@ -138,7 +138,7 @@ function ActiveChores() {
   const openChore = useOpenChore()
   const now = today()
 
-  if (chores.length === 0) return <p className="py-12 text-center text-ink/70">No Chores yet.</p>
+  if (chores.length === 0) return <p className="py-12 text-center text-ink/70">No Chores yet. Add one with New Chore, such as wiping the kitchen counters.</p>
   return (
     <>
       {/* A phone gets a plain list */}

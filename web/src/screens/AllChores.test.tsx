@@ -323,3 +323,24 @@ test('Restore says so when an active Chore has taken the Name', async () => {
 
   expect(await screen.findByText('There is already a Chore called take out the bins.')).toBeVisible()
 })
+
+const noChoresYet = 'No Chores yet. Add one with New Chore, such as wiping the kitchen counters.'
+
+test('with no Chores, the Active view says how to add one, and Archived says nothing is Archived', async () => {
+  stubApi({ '/api/session': 204, '/api/chores': [], '/api/chores?archived=true': [] })
+  renderAt('/chores')
+  expect(await screen.findByText(noChoresYet)).toBeInTheDocument()
+
+  await userEvent.click(screen.getByRole('link', { name: 'Archived' }))
+
+  expect(await screen.findByText('Nothing is Archived.')).toBeInTheDocument()
+  expect(screen.queryByText(noChoresYet)).not.toBeInTheDocument()
+})
+
+test('with only Archived Chores, the Active view still says how to add one', async () => {
+  const bins = chore(5, 'Take out the bins', { archivedOn: '2027-03-08' })
+  stubApi({ '/api/session': 204, '/api/chores': [], '/api/chores?archived=true': [bins] })
+  renderAt('/chores')
+
+  expect(await screen.findByText(noChoresYet)).toBeInTheDocument()
+})
