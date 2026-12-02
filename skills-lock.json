@@ -1,0 +1,256 @@
+{
+  "version": 2,
+  "skills": {
+    "babysit": {
+      "source": "lordalisat/software-factory",
+      "ref": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "commit": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "sourceType": "github",
+      "skillPath": "skills/babysit/SKILL.md",
+      "computedHash": "13278deab916a183d3da395e3abeab232f1b4eb6a262aa2efd9ea1302f812cae"
+    },
+    "batch": {
+      "source": "lordalisat/software-factory",
+      "ref": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "commit": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "sourceType": "github",
+      "skillPath": "packs/pocock/skills/batch/SKILL.md",
+      "computedHash": "b4b6092b0f5ac0c19bfc29559dda877d036555a72442add8803b1819f4b3747b"
+    },
+    "build": {
+      "source": "lordalisat/software-factory",
+      "ref": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "commit": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "sourceType": "github",
+      "skillPath": "skills/build/SKILL.md",
+      "computedHash": "ea26de7b092fc3caf8674286c713270363ed4c811d7443a718262f88f1a58941"
+    },
+    "clean-up": {
+      "source": "lordalisat/software-factory",
+      "ref": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "commit": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "sourceType": "github",
+      "skillPath": "skills/clean-up/SKILL.md",
+      "computedHash": "2c28bda494fb2d2759f1ecaa73c0d97f7c00c5e292c9026ecd6cebe967b53d9e"
+    },
+    "close-batch": {
+      "source": "lordalisat/software-factory",
+      "ref": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "commit": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "sourceType": "github",
+      "skillPath": "packs/pocock/skills/close-batch/SKILL.md",
+      "computedHash": "95ff9eac5ce5d579444e48d0e78929a933d615f52d6a839a0d6849830c54435a"
+    },
+    "code-review": {
+      "source": "lordalisat/software-factory",
+      "ref": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "commit": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "sourceType": "github",
+      "skillPath": "skills/code-review/SKILL.md",
+      "computedHash": "63b0dbca2b261a6f4fe78601422cb58cda78cee466ae052e833569ff2032804c"
+    },
+    "codebase-design": {
+      "source": "mattpocock/skills",
+      "ref": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/codebase-design/SKILL.md",
+      "computedHash": "d40f025dc1b0f2020663260f38f2bcb8d6ed3523afb11e5fda624b01238677e8"
+    },
+    "domain-modeling": {
+      "source": "mattpocock/skills",
+      "ref": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/domain-modeling/SKILL.md",
+      "computedHash": "7d4453f798d7785c945972abe0871493caf884fa3ee82725cc71e783de6176ea"
+    },
+    "experience-review": {
+      "source": "lordalisat/software-factory",
+      "ref": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "commit": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "sourceType": "github",
+      "skillPath": "skills/experience-review/SKILL.md",
+      "computedHash": "127f215a22524cb1dcf857515b2ee8082aeeba1ca9a1df8c0cff8c939e6f9ad9"
+    },
+    "grill-with-docs": {
+      "source": "mattpocock/skills",
+      "ref": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/grill-with-docs/SKILL.md",
+      "computedHash": "02e258f41d210f9b2e7cce9faf62b3c59e8fcebe5d2736369c3cd07d471324f8"
+    },
+    "grilling": {
+      "source": "mattpocock/skills",
+      "ref": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/grilling/SKILL.md",
+      "computedHash": "485451958784497cd4c4dbea13cb5bbb579da58fac0d0e45f3bcb310fab68ac7"
+    },
+    "implement": {
+      "source": "lordalisat/software-factory",
+      "ref": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "commit": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "sourceType": "github",
+      "skillPath": "packs/pocock/skills/implement/SKILL.md",
+      "computedHash": "175586036e29dcd8a2cf3ee94348e4eeabe3d8ffa6f3b79d1b6f620ddaa4aaea"
+    },
+    "implement-and-review": {
+      "source": "lordalisat/software-factory",
+      "ref": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "commit": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "sourceType": "github",
+      "skillPath": "skills/implement-and-review/SKILL.md",
+      "computedHash": "f581fa551da14b759f3d173687ec584c4dd60f16d0a16dd7f587c52e3d272948"
+    },
+    "open-pr": {
+      "source": "lordalisat/software-factory",
+      "ref": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "commit": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "sourceType": "github",
+      "skillPath": "skills/open-pr/SKILL.md",
+      "computedHash": "af75ea7d8ee27f3c7bf2a92a5be5d52931fde8488bba589a9b43239168b193bc"
+    },
+    "prototype": {
+      "source": "mattpocock/skills",
+      "ref": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/prototype/SKILL.md",
+      "computedHash": "1e3ba2202a5b77b8aa50bc4447432331d6e42590e53ec0935689662cfed199ca"
+    },
+    "research": {
+      "source": "mattpocock/skills",
+      "ref": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/research/SKILL.md",
+      "computedHash": "7662666af51f8b1672ed7d88360d4b82656da21bb7b11c49e956eeb3036b85d5"
+    },
+    "retro": {
+      "source": "lordalisat/software-factory",
+      "ref": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "commit": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "sourceType": "github",
+      "skillPath": "skills/retro/SKILL.md",
+      "computedHash": "0365db1125f71811ddebd41d03842d6943e0de10b87ab09f845e792779f98921"
+    },
+    "security-review": {
+      "source": "lordalisat/software-factory",
+      "ref": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "commit": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "sourceType": "github",
+      "skillPath": "skills/security-review/SKILL.md",
+      "computedHash": "3ee90f0755591089eeb023432860d667281db68dea4ca8551baa632ee11a9407"
+    },
+    "setup-factory": {
+      "source": "lordalisat/software-factory",
+      "ref": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "commit": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "sourceType": "github",
+      "skillPath": "skills/setup-factory/SKILL.md",
+      "computedHash": "c0b3a2dd8e932ccf5158982b6059acfeaa944acb935548eaa034eb9f4f420e01"
+    },
+    "spec-review": {
+      "source": "lordalisat/software-factory",
+      "ref": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "commit": "b263d52aa74b75912447c16f2b65ea725ef292d4",
+      "sourceType": "github",
+      "skillPath": "skills/spec-review/SKILL.md",
+      "computedHash": "cc8398e154ec0d9b0b9f7c32dc52abcd30248681378e90b713593ba3959a5fd5"
+    },
+    "tdd": {
+      "source": "mattpocock/skills",
+      "ref": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/tdd/SKILL.md",
+      "computedHash": "e3e0f78ff1c2d52ffefa0378baa1e80e129d359288cf9a56f4e59afcd2aac86c"
+    },
+    "to-questionnaire": {
+      "source": "mattpocock/skills",
+      "ref": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/to-questionnaire/SKILL.md",
+      "computedHash": "0bcb2b31a45a3d176daa07c16d6532ee7819b802de081090c3fa856702767b13"
+    },
+    "to-spec": {
+      "source": "mattpocock/skills",
+      "ref": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/to-spec/SKILL.md",
+      "computedHash": "eb934b5eda9523c7853a2741544bd4721ee1bea471f5a04f8397827f67bdbdda"
+    },
+    "to-tickets": {
+      "source": "mattpocock/skills",
+      "ref": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/to-tickets/SKILL.md",
+      "computedHash": "17496514c92954f68eacdf2b1221e2ddb39fa231b83f03c70bc7d4422f704b2d"
+    },
+    "triage": {
+      "source": "mattpocock/skills",
+      "ref": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/triage/SKILL.md",
+      "computedHash": "4342a07c9ebe0696713ec93a883c46e56503a587a34d824fabab5ca61e3bdfbb"
+    },
+    "ui-sdk": {
+      "source": "vercel-labs/ui",
+      "ref": "926dab872d1f2aa23df4bd9b5cf21c879c9abac9",
+      "commit": "926dab872d1f2aa23df4bd9b5cf21c879c9abac9",
+      "sourceType": "github",
+      "skillPath": "packages/core/skills/ui-sdk/SKILL.md",
+      "computedHash": "cabe635c8f279e77b50a265c499ea2e8ebd471574b96acfc61a11a147d553e6d"
+    },
+    "upstream-code-review": {
+      "source": "mattpocock/skills",
+      "ref": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/code-review/SKILL.md",
+      "computedHash": "b30fa64b5c8b27fe6459a4c23564eaf5306057ff59ff73af2477f8cd22fa619c",
+      "skillName": "code-review"
+    },
+    "upstream-implement": {
+      "source": "mattpocock/skills",
+      "ref": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/implement/SKILL.md",
+      "computedHash": "3c0393fc199c278e7d976ceeed8646cf17d8fc49d9d4d0e6877e287507392899",
+      "skillName": "implement"
+    },
+    "upstream-retro": {
+      "source": "mattpocock/skills",
+      "ref": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/retro/SKILL.md",
+      "computedHash": "37ff53f0047d16c9749cb4954e002bf87a1e1db3c8722c8e4a0ced8e61ac5b8b",
+      "skillName": "retro"
+    },
+    "wayfinder": {
+      "source": "mattpocock/skills",
+      "ref": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "sourceType": "github",
+      "skillPath": "skills/engineering/wayfinder/SKILL.md",
+      "computedHash": "bd82983c105881f6cb0c15e5d029c0d5fca756939b69eebe94e49003069a276f"
+    },
+    "writing-for-agents": {
+      "source": "mattpocock/skills",
+      "ref": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "commit": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+      "sourceType": "github",
+      "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
+      "computedHash": "e79a2476b2417b228922453478d9505a6b9af19f3a412e560728ce62ed3555ca"
+    }
+  }
+}

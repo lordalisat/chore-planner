@@ -2,10 +2,19 @@
 # Every check a PR must pass: .NET build (style included) and tests, web lint, types and tests.
 # One line per step; only a failing step prints its output. CI runs the same script.
 #   ./check            from the host (runs itself in the devcontainer) or inside it
+#   ./check --one <test name filter | web/<test file>>   one .NET test filter, or one web test file
 set -e
 cd "$(dirname "$0")"
 if [ -z "$CI" ] && [ ! -f /.dockerenv ] && [ ! -f /run/.containerenv ]; then
   exec ./dev ./check "$@"
+fi
+
+if [ "$1" = --one ]; then
+  [ -n "$2" ] || { echo "usage: ./check --one <test name filter | web/<test file>>" >&2; exit 2; }
+  case "$2" in
+    web/*) cd web && exec npx vitest run "${2#web/}" ;;
+    *) exec dotnet test --filter "$2" ;;
+  esac
 fi
 
 log=$(mktemp)
