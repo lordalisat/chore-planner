@@ -21,4 +21,4 @@ The recipe, for both, and for a hand test the user asks for:
 
 ## After a PR merges
 
-The `clean-up` skill removes merged worktrees, their branches and the servers they left running in the devcontainer.
+The `clean-up-merged` skill removes merged worktrees, their branches and the servers they left running in the devcontainer.

@@ -1,8 +1,8 @@
 #!/bin/sh
 # Remove every worktree whose branch is merged into origin/main, with its branch and the
 # processes it left running in the devcontainer. The sweep runs from the main checkout.
-#   clean-up -n            only print what it would do
-#   clean-up --stop-here   from a worktree: only stop its own processes, so it can be removed
+#   clean-up-merged -n            only print what it would do
+#   clean-up-merged --stop-here   from a worktree: only stop its own processes, so it can be removed
 set -e
 dry= here=
 for arg; do
@@ -10,7 +10,7 @@ for arg; do
     -n) dry=1 ;;
     --stop-here) here=$(cd "$(git rev-parse --show-toplevel)" && pwd -P) ;;
     # A typo must not fall through to the sweep
-    *) echo "clean-up: unknown option $arg (use -n or --stop-here)" >&2; exit 1 ;;
+    *) echo "clean-up-merged: unknown option $arg (use -n or --stop-here)" >&2; exit 1 ;;
   esac
 done
 run() { if [ -n "$dry" ]; then echo "  would: $*"; else "$@"; fi; }
@@ -40,9 +40,9 @@ stop() { # stop every process under worktree $1 (relative path), and wait up to 
 
 if [ -n "$here" ]; then
   case "$here" in
-    "$main") echo "clean-up: --stop-here runs in a worktree, not the main checkout" >&2; exit 1 ;;
+    "$main") echo "clean-up-merged: --stop-here runs in a worktree, not the main checkout" >&2; exit 1 ;;
     "$main"/.claude/worktrees/*) ;;
-    *) echo "clean-up: $here is not under $main/.claude/worktrees" >&2; exit 1 ;;
+    *) echo "clean-up-merged: $here is not under $main/.claude/worktrees" >&2; exit 1 ;;
   esac
   echo "stop processes of ${here#"$main"/}"
   stop "${here#"$main"/}"

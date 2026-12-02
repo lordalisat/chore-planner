@@ -27,3 +27,10 @@ node_modules/
 .claude/worktrees/
 # Screenshots from /experience-review; the PR describes them instead
 /.scratch/experience-review/
+.factory/
+.agents/skills/
+.claude/skills/*
+# Project skills the factory doesn't pin stay committed (until the factory supports project-owned skills)
+!.claude/skills/clean-up-merged/
+# ui-sdk: vercel-labs/ui packages/core/skills/ui-sdk @ 926dab872d1f2aa23df4bd9b5cf21c879c9abac9
+!.claude/skills/ui-sdk/
