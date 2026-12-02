@@ -18,7 +18,6 @@ When there are no Chores (not counting Archived ones), All Chores' Active view s
 4. As a household member with only Archived Chores, I want the Active view to invite adding a Chore too, so that it doesn't look broken.
 5. As a household member viewing Archived, I want its empty state ("Nothing is Archived.") unchanged, so that it doesn't tell me to add something Archived.
 6. As a household member, I want the wording to use the glossary's terms (Chore, never task or todo), so that the app speaks one language.
-7. As a household member using an assistant through the agent bridge, I want the empty state to read the same, so that the assistant can relay it.
 
 ## Implementation Decisions
 
@@ -30,7 +29,8 @@ When there are no Chores (not counting Archived ones), All Chores' Active view s
 ## Testing Decisions
 
 - A good test renders the screen as a user sees it and asserts on visible text, not on component structure.
-- The All Chores screen test, with the test API returning no Chores, asserts the new text is shown in the Active view, and that the Archived view still shows "Nothing is Archived." Prior art: the existing All Chores and Areas screen tests, which render through the test API.
+- The All Chores screen test, with the test API returning no Chores, asserts the new text is shown in the Active view, and that the Archived view still shows "Nothing is Archived."
+- A second case, with the test API returning no active Chores and one Archived Chore, asserts the Active view shows the new text. Prior art: the existing All Chores and Areas screen tests, which render through the test API.
 - No seed change: an empty database is the state, and `./serve` on a fresh database before `./seed` shows it (or the API with no Chores).
 - No agent-test change: no new control or action.
 
@@ -39,6 +39,7 @@ When there are no Chores (not counting Archived ones), All Chores' Active view s
 - The Overview's and Areas' empty states.
 - A button or link inside the empty state.
 - Any empty-state illustration.
+- What an assistant reads through the agent bridge: it exposes controls, and the empty state is a plain paragraph with none.
 
 ## Further Notes
 

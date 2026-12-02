@@ -7,5 +7,6 @@ Status: ready-for-agent
 **Blocked by:** None (can start immediately)
 
 - [ ] With no Chores, All Chores' Active view shows "No Chores yet. Add one with New Chore, such as wiping the kitchen counters."
+- [ ] With no active Chores and one Archived Chore, the Active view shows the same text.
 - [ ] With no Archived Chores, the Archived view still shows "Nothing is Archived."
-- [ ] The All Chores screen test covers both, through the test API.
+- [ ] The All Chores screen test covers all three, through the test API.
