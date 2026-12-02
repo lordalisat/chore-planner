@@ -1,6 +1,6 @@
 # 01: All Chores empty state invites adding a Chore
 
-Status: ready-for-agent
+Status: resolved
 
 **What to build:** a household member who opens All Chores with no Chores (not counting Archived ones) reads "No Chores yet. Add one with New Chore, such as wiping the kitchen counters." in the Active view, so they know how to add one. The Archived view's empty state stays "Nothing is Archived." Spec: `.scratch/all-chores-empty-state/spec.md`.
 
