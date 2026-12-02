@@ -27,12 +27,15 @@ jobs:
       - name: skills restore, frozen to skills-lock.json
         run: |
           # Fails when a restored skill differs from its hash in the lock. It runs first, so the doctor sees
-          # the installed skills.
-          npx --yes skills@1.9.0 install --frozen-lockfile
+          # the installed skills. It installs for the manifest's agents only, not each agent the CLI detects.
+          npx --yes skills@1.9.0 install --frozen-lockfile --agent $(yq '.agents | join(" ")' factory.yaml)
       - name: factory doctor, at the release factory.yaml pins
         if: ${{ !cancelled() }}
         run: |
-          npx --yes --allow-git=root --package="git+https://github.com/lordalisat/software-factory.git#v$(yq '.factory' factory.yaml)" factory doctor
+          # A release's ref is its tag, v<version>; a commit pin, to try a fix before its release, is its own ref.
+          pin=$(yq '.factory' factory.yaml)
+          case "$pin" in *.*) ref="v$pin" ;; *) ref="$pin" ;; esac
+          npx --yes --allow-git=root --package="git+https://github.com/lordalisat/software-factory.git#$ref" factory doctor
       - name: check, from the run contract
         if: ${{ !cancelled() }}
         run: sh -c "$(yq '.run.check' factory.yaml)"
@@ -73,7 +76,9 @@ jobs:
           esac
       - name: install the factory, at the release factory.yaml pins
         run: |
-          npm install --global --allow-git=root "git+https://github.com/lordalisat/software-factory.git#v$(yq '.factory' factory.yaml)"
+          pin=$(yq '.factory' factory.yaml)
+          case "$pin" in *.*) ref="v$pin" ;; *) ref="$pin" ;; esac
+          npm install --global --allow-git=root "git+https://github.com/lordalisat/software-factory.git#$ref"
       - name: skills restore, frozen to the base branch's skills-lock.json
         env:
           BASE_REF: ${{ github.base_ref }}
@@ -86,7 +91,7 @@ jobs:
           fi
           cp skills-lock.json "$RUNNER_TEMP/head-skills-lock.json"
           cp "$RUNNER_TEMP/skills-lock.json" skills-lock.json
-          npx --yes skills@1.9.0 install --frozen-lockfile
+          npx --yes skills@1.9.0 install --frozen-lockfile --agent $(yq '.agents | join(" ")' factory.yaml)
           cp "$RUNNER_TEMP/head-skills-lock.json" skills-lock.json
       - name: factory review security and code-review
         env:
