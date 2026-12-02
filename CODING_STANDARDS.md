@@ -19,12 +19,3 @@ A domain concept that will gain kinds (a ticket, spec or `.scratch/` file hints 
 ## Agent tests
 
 `web/src/agent.test.tsx` drives every screen through the ui-sdk agent bridge. A change that adds a screen, a dialog or something a screen exists to do (add, postpone, restore, delete) adds the names of its controls to an `expectNamed` there and one agent step per such action; anything behind `data-agent-confirm` is refused first, then runs once approved.
-
-## Seed data
-
-A change that adds a state a screen can show (a new kind of Preferred Day, a new Overview section, a new mark on a row) adds a Chore in that state to `./seed`, so every later review gets it in one step.
-
-## Evidence in the PR
-
-- A change under `web/` says what `/experience-review` saw at phone and desktop width on every screen it touches: its hard findings (none, or how they were fixed) and what was checked. Screenshots stay with the review; `gh` can't attach them.
-- A change to the build environment (`.devcontainer/`, `Dockerfile`, `compose.yaml`, `dev`, `check`, `seed`, `serve`, `.github/`) shows output of it actually running: `devcontainer up`, `docker build`, a CI run. A syntax check isn't evidence.

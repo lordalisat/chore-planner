@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && pin=$(sed -n 's/^factory: *//p' factory.yaml) && case \"$pin\" in *.*) pin=\"v$pin\" ;; esac && npx -y --allow-git=root \"github:lordalisat/software-factory#$pin\" doctor --session-start"
+          }
+        ]
+      }
+    ]
+  }
+}

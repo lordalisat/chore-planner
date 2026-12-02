@@ -15,3 +15,4 @@ fi
 if [ -f web/package.json ]; then
   if [ -f web/package-lock.json ]; then npm ci --prefix web; else npm install --prefix web; fi
 fi
+npx --yes skills@1.9.0 install --frozen-lockfile --agent claude-code opencode

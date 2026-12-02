@@ -2,7 +2,7 @@
 # Fills a running dev API with Areas and one Chore in every state a review needs, dated from today:
 # Overdue, due today, soon, Later, Anytime, One-off, finished, Dormant, missed inside its Season, Archived,
 # a weekday in the month as Preferred Day, a short and a capped Description, and Items with one ticked.
-# For an empty, throwaway database (docs/agents/dev-environment.md, "Seeing it run").
+# For an empty, throwaway database (docs/agents/dev-environment.md, "The running app").
 #   ./seed            from the host (runs itself in the devcontainer) or inside it, with the API up
 set -e
 cd "$(dirname "$0")"

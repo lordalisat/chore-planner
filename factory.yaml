@@ -1,0 +1,10 @@
+factory: b263d52aa74b75912447c16f2b65ea725ef292d4
+pack: pocock
+run:
+  check: ./check
+  serve: ./serve
+  serve-stop: ./serve stop
+  seed: ./seed
+  test-one: ./check --one
+  ui: [390, 1280]
+agents: [claude-code, opencode]
