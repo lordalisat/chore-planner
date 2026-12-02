@@ -1,0 +1,10 @@
+factory: "fceb6d09370a89970751427ec85e00e02b60a77a"
+pack: pocock
+run:
+  check: ./check
+  serve: ./serve
+  serve-stop: ./serve stop
+  seed: ./seed
+  test-one: ./check --one
+  ui: [390, 1280]
+agents: [claude-code, opencode]

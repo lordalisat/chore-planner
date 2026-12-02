@@ -2,13 +2,6 @@
 
 Run `dotnet`, `npm` and the app through `./dev`; check with `./check`; a `web/` change is seen in a browser at phone and desktop width. See `docs/agents/dev-environment.md`.
 
-## Before a PR
-
-1. `./check` passes.
-2. `/code-review` against `main`.
-3. For a diff touching `web/`: `/experience-review` after it.
-4. `/pr` writes the body, with what both reviews found as Evidence.
-
 ## Agent skills
 
 ### Issue tracker
@@ -26,3 +19,9 @@ Before using ui-sdk, follow the `ui-sdk` skill and read `web/node_modules/@ui-sd
 ### Domain docs
 
 Single-context: one `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
+
+## Working here
+
+`factory.yaml` is this project's manifest: the factory release it pins, its pack, the run contract (the commands that check, serve and seed it) and the agents it supports. Read it rather than guessing a command.
+
+Build a spec's next batch with the `build` skill. Finish with `open-pr`: it opens the PR from the before-PR checkpoint's results.
